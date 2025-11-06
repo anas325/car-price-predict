@@ -1,0 +1,13 @@
+v1
+
+Random Forest CV MAPE: 0.2031 ± 0.0266
+XGBoost CV MAPE: 0.2200 ± 0.0269
+
+v2 (added 'brand/model mean' feature)
+
+Random Forest CV MAPE: 0.2031 ± 0.0266
+XGBoost CV MAPE: 0.2200 ± 0.0269
+
+v3
+
+lightGBM CV MAPE : 0.1886
